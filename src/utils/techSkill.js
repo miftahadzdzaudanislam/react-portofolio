@@ -23,6 +23,7 @@ import {
   SiPhp,
   SiGit,
   SiN8N,
+  SiSupabase,
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
 import { ImOffice } from "react-icons/im";
@@ -87,6 +88,11 @@ export const techSkills = [
         techName: "MongoDB",
         icon: SiMongodb,
         colorClass: "bg-[#47A248] text-white",
+      },
+      {
+        techName: "Supabase",
+        icon: SiSupabase,
+        colorClass: "bg-[#3ECF8E] text-black",
       },
       {
         techName: "Express.js",
