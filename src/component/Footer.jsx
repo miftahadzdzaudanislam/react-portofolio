@@ -1,5 +1,5 @@
 import { contacts } from "@/utils/contact";
-import { ArrowUpIcon } from "lucide-react";
+import { ArrowUpIcon, Heart } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
@@ -32,7 +32,12 @@ export default function Footer() {
             </div>
             <div className="pt-1 text-center md:text-start">
               <p className="italic text-gray-600 text-sm">
-                Made with love © {new Date().getFullYear()} - All right reserved
+                <span>Made with</span>{" "}
+                <Heart
+                  size={16}
+                  className="text-red-500 fill-red-500 inline-block"
+                />{" "}
+                <span>© {new Date().getFullYear()} - All right reserved</span>
               </p>
               <p className="italic text-gray-600 text-sm">
                 Built with React & Tailwind

@@ -3,8 +3,23 @@ import RelaoneContent from "@/contents/relaone.mdx?raw";
 import { SiMysql } from "react-icons/si";
 import { RiTailwindCssFill } from "react-icons/ri";
 import { FiFigma } from "react-icons/fi";
+import { TbTopologyStar3 } from "react-icons/tb";
 
 export const projects = [
+  {
+    img: "/projects/cfo-ai.png",
+    title: "CFO AI - Automated Cash Flow Report",
+    desc: "AI-powered automation system that transforms monthly cash flow data into strategic financial analysis and automated PDF reports.",
+    link: "cfo-ai",
+    github: "https://github.com/miftahadzdzaudanislam/n8n-sib-ai",
+    tech: [
+      {
+        techName: "n8n",
+        icon: TbTopologyStar3,
+        colorClass: "bg-[#EA4B71] text-white",
+      },
+    ],
+  },
   {
     img: "/projects/relaone.png",
     title: "RelaOne - Volunteer App",
@@ -91,8 +106,7 @@ export const projects = [
     title: "PoCard - Pokémon TCG Price Guide",
     desc: "A simple web app to view, search, and manage your Pokémon Trading Card Game (TCG) collection.",
     link: "pocard",
-    website:
-      "https://pocard-eosin.vercel.app/",
+    website: "https://pocard-eosin.vercel.app/",
     github: "https://github.com/miftahadzdzaudanislam/pocard",
     // content: RelaoneContent,
     tech: [
@@ -100,11 +114,6 @@ export const projects = [
         techName: "React",
         icon: FaReact,
         colorClass: "bg-[#61DAFD] text-black",
-      },
-      {
-        techName: "Tailwind CSS",
-        icon: RiTailwindCssFill,
-        colorClass: "bg-[#22D3EE] text-black",
       },
     ],
   },

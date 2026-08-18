@@ -1,4 +1,4 @@
-import { FaLaptopCode, FaPalette, FaServer } from "react-icons/fa";
+import { FaLaptopCode, FaPalette, FaProjectDiagram, FaServer } from "react-icons/fa";
 
 export const skills = [
   {
@@ -18,5 +18,11 @@ export const skills = [
     desc: "Design intuitive flows and delightful visual experiences.",
     icon: FaPalette,
     accent: "fill-accent",
+  },
+  {
+    title: "N8N Automation",
+    desc: "Build automated workflows that connect tools, APIs, and AI.",
+    icon: FaProjectDiagram,
+    accent: "fill-secondary",
   },
 ];

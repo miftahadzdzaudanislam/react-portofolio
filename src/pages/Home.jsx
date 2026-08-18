@@ -20,7 +20,7 @@ export default function Home() {
             <h1 className="text-5xl font-bold underline pb-8 font-comic">
               My Skills
             </h1>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mx-5">
+            <div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-10 gap-y-16">
               <Skill skills={skills} />
             </div>
           </div>
